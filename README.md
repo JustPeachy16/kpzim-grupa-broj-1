@@ -24,15 +24,14 @@ Sve potrebne datoteke nalaze se u mapi `data/`. Rad ne treba internet.
 | [tipka x] | [...] |
 
 ## Ideja i proces
-[3–6 rečenica. Polazište i reference. Što se mijenjalo tijekom rada i zašto. Na što ste naišli.]
 
 ## Tehnički opis
-- **Tehnologija:** py5 [verzija], Python [verzija]
-- **Glavni dijelovi koda:** [npr. `cestice.py`: klasa Cestica; `main.py`: stanja programa]
-- **Poznata ograničenja:** [npr. usporava iznad 1000 elemenata]
+- **Tehnologija:** py5, Python
+- **Glavni dijelovi koda:** 
+- **Poznata ograničenja:**
 
 ## Podjela rada
-| Član/ica | Zaduženja |
+| Članice | Zaduženja |
 |---|---|
 | [Nikolina] | [...] |
 | [Paula] | [...] |
@@ -45,7 +44,7 @@ Sve potrebne datoteke nalaze se u mapi `data/`. Rad ne treba internet.
 - **Tuđi kod ili tutorijali:** [izvor], [što je preuzeto ili prilagođeno]
 
 ## Korištenje AI alata
-[Je li korišten AI i u koju svrhu (npr. objašnjenje greške, prijedlog strukture) te što je vaš samostalni rad. Ako AI nije korišten, napišite to.]
+
 
 ## Licenca ovog rada
 [npr. kod: MIT, vizuali: CC BY 4.0, ili „sva prava pridržana"]
